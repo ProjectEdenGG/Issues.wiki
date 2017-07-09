@@ -4,6 +4,8 @@
 Typically nerd-grammers post their code here, with the ability to post updates, report bugs, and other nerd-stuffs. Think social media for pugagrammers. they can share code-stuff and keep all the versions of something in one place, track updates and stuff. But since you can report issues and comments and stuff, Pug has adapted it to serve as his to do list, bug reporting, and idea page all in one
 > -- Filid, 12/9/17
 
+We are using GitHub as a replacement to Wunderlist to track tasks/projects and bugs.
+
 ## Issues
 [Issues](https://github.com/PugaBear/BearNation/issues) can be thought of as many things, depending on the content of the issue. Generally we will be using them as a location to store all the information relevant to specific task, as to-do list items/reminders, or as bug reports. 
 ### Title
