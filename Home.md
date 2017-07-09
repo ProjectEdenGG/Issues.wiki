@@ -7,7 +7,7 @@ Typically nerd-grammers post their code here, with the ability to post updates, 
 We are using GitHub as a replacement to Wunderlist to track tasks/projects and bugs.
 
 ## Issues
-[Issues](https://github.com/PugaBear/BearNation/issues) can be thought of as many things, depending on the content of the issue. Generally we will be using them as a location to store all the information relevant to specific task, as to-do list items/reminders, or as bug reports. 
+[Issues](https://github.com/PugaBear/BearNation/issues) can be thought of as many things, depending on the content of the issue. Generally we will be using them to _store all the information relevant to task_, as _to-do list items/reminders_, or as _bug reports_. 
 ### Title
 This is a short (almost always less than 50 characters) description of the content of the "issue" (remember, an issue is not necessarily a problem- it's whatever we make it). You should be able to identify in a general sense what the issue is about by the title.
 ##### Good titles
