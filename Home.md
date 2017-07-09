@@ -111,4 +111,5 @@ Add/remove a **label**
 !issue search [open|closed] <query>
 # Ex: !issue search koda
 # Ex: !issue search closed wiki
+# Ex: !issue search assignee:PugaBear
 ```
