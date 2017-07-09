@@ -2,7 +2,7 @@
 
 > Its a nerd toy.
 Typically nerd-grammers post their code here, with the ability to post updates, report bugs, and other nerd-stuffs. Think social media for pugagrammers. they can share code-stuff and keep all the versions of something in one place, track updates and stuff. But since you can report issues and comments and stuff, Pug has adapted it to serve as his to do list, bug reporting, and idea page all in one
-> -- Filid, 12/9/17
+> -- Filid, 7/9/17
 
 We are using GitHub as a replacement to Wunderlist to track tasks/projects and bugs.
 
