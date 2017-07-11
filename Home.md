@@ -100,9 +100,9 @@ Add/remove a **label**
 
 **Assign/unassign** a user
 ```yaml
-!issue [un]assign <id> <user>
-# Ex: !issue assign 3 PugaBear
-# Note: Make sure to use GitHub names, not Discord/MC names, if they differ.
+!issue [un]assign <id> @<user(s)> 
+# Ex: !issue assign 3 @PugaBear @Filid
+# Note: Make sure you @mention the user.
 ```
 
 ### Search
