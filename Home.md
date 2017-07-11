@@ -36,12 +36,12 @@ People that are in charge of completing the issue, whether that means fixing a b
 1. The issues tab. You will need to click this before you see any of the rest of the items
 1. New issue button
 1. Issue assignee(s); who is tasked with the completion of the issue.
-1. Issue ID. You can reference issues by their IDs both in GitKoda commands and in comments.
+1. Issue ID. You can reference issues by their IDs both in Jayce commands and in comments.
 1. Issue labels
 1. Issue comment count
 
-# GitKoda
-GitKoda is [a bot that I developed](https://github.com/PugaBear/GitKoda) to allow you to use GitHub without needing to open GitHub. Say you found a bug that the Admins need to address; instead of needing to:
+# Jayce
+Jayce is [a bot that I developed](https://github.com/PugaBear/Jayce) to allow you to use GitHub without needing to open GitHub. Say you found a bug that the Admins need to address; instead of needing to:
 1. Open a browser
 1. Navigate to https://github.com
 1. Login if needed
