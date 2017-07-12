@@ -94,7 +94,7 @@ Command: `!issue, !issues`
 Add/remove a **label**
 ```yaml
 !issue label[s] <id> <add|remove> <labels>
-# Ex: !Issue labels 3 add code minigames
+# Ex: !issue labels 3 add code minigames
 # Ex: !issue label 3 remove minigames
 ``` 
 
