@@ -108,8 +108,8 @@ Add/remove a **label**
 ### Search
 **Search** issue titles and comments for keywords
 ```yaml
-!issue search [open|closed] <query>
+!issue search <query>
 # Ex: !issue search koda
-# Ex: !issue search closed wiki
+# Ex: !issue search is:closed wiki
 # Ex: !issue search assignee:PugaBear
 ```
