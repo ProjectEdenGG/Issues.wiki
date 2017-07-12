@@ -100,8 +100,8 @@ Add/remove a **label**
 
 **Assign/unassign** a user
 ```yaml
-!issue [un]assign <id> @<user(s)> 
-# Ex: !issue assign 3 @PugaBear @Filid
+!issue assign <id> @<user> 
+# Ex: !issue assign 3 @PugaBear
 # Note: Make sure you @mention the user.
 ```
 
