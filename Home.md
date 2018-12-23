@@ -16,6 +16,7 @@ This is a short (almost always less than 50 characters) description of the conte
 ##### Bad titles
 - Shops broken
 - RIP Trade sign
+- Fix the thing
 
 ### Body 
 This is where you include all the information related to the issue. If it is a bug report, screenshots, test results, etc should be included. If the issue is a task, things you include could be steps to complete the task, chat logs of the task being brainstormed, notes, links, and so on.
