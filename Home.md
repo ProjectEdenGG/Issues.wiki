@@ -1,13 +1,13 @@
 # Understanding GitHub
 
 > Its a nerd toy.
-Typically nerd-grammers post their code here, with the ability to post updates, report bugs, and other nerd-stuffs. Think social media for pugagrammers. they can share code-stuff and keep all the versions of something in one place, track updates and stuff. But since you can report issues and comments and stuff, Pug has adapted it to serve as his to do list, bug reporting, and idea page all in one
+Typically nerd-grammers post their code here, with the ability to post updates, report bugs, and other nerd-stuffs. Think social media for programmers. they can share code-stuff and keep all the versions of something in one place, track updates and stuff. But since you can report issues and comments and stuff, Griffin has adapted it to serve as his to do list, bug reporting, and idea page all in one
 > -- Filid, 7/9/17
 
 We are using GitHub as a replacement to Wunderlist to track tasks/projects and bugs.
 
 ## Issues
-[Issues](https://github.com/Pugabyte/BearNation/issues) can be thought of as many things, depending on the content of the issue. Generally we will be using them to _store all the information relevant to task_, as _to-do list items/reminders_, or as _bug reports_. 
+[Issues](https://github.com/ProjectEdenGG/Issues/issues) can be thought of as many things, depending on the content of the issue. Generally we will be using them to _store all the information relevant to task_, as _to-do list items/reminders_, or as _bug reports_. 
 ### Title
 This is a short (almost always less than 50 characters) description of the content of the "issue" (remember, an issue is not necessarily a problem- it's whatever we make it). You should be able to identify in a general sense what the issue is about by the title.
 ##### Good titles
@@ -22,13 +22,13 @@ This is a short (almost always less than 50 characters) description of the conte
 This is where you include all the information related to the issue. If it is a bug report, screenshots, test results, etc should be included. If the issue is a task, things you include could be steps to complete the task, chat logs of the task being brainstormed, notes, links, and so on.
 
 ### Labels
-[Labels](https://github.com/Pugabyte/BearNation/labels) can tell you many different things; most commonly, it is what the issue involves and/or requires. For example, many issues are tagged with `code` because they will require me to code something. Some issues are tagged `plugin` because they involve a plugin not maintained by me.
+[Labels](https://github.com/ProjectEdenGG/Issues/labels) can tell you many different things; most commonly, it is what the issue involves and/or requires. For example, many issues are tagged with `code` because they will require me to code something. Some issues are tagged `plugin` because they involve a plugin not maintained by me.
 
 ### Assignees
 People that are in charge of completing the issue, whether that means fixing a bug or brainstorming ideas for a new feature or what ever else the task details. If you are assigned an issue, that issue is your responsibility.
 
 ## Projects
-[Projects](https://github.com/Pugabyte/BearNation/projects) are ongoing, big picture tasks. Currently we have 6 projects; `Survival`, `Minigames`, `Skyblock`, `Store`, `Quality and Features`, and `Backend and Maintainability`. These are the most actively developed parts or ideas of the server. They all have multiple issues attached to them, which can be tagged as 'Ideas', 'In Progress', and more.
+[Projects](https://github.com/ProjectEdenGG/Issues/projects) are ongoing, big picture tasks. Currently we have 6 projects; `Survival`, `Minigames`, `Skyblock`, `Store`, `Quality and Features`, and `Backend and Maintainability`. These are the most actively developed parts or ideas of the server. They all have multiple issues attached to them, which can be tagged as 'Ideas', 'In Progress', and more.
 
 # Using the website
 ## Issues
@@ -42,7 +42,7 @@ People that are in charge of completing the issue, whether that means fixing a b
 1. Issue comment count
 
 # Jayce
-Jayce is [a bot that I developed](https://github.com/Pugabyte/Jayce) to allow you to use GitHub without needing to open GitHub. Say you found a bug that the Admins need to address; instead of needing to:
+Jayce is [a bot that I developed](https://github.com/ProjectEdenGG/Jayce) to allow you to use GitHub without needing to open GitHub. Say you found a bug that the Admins need to address; instead of needing to:
 1. Open a browser
 1. Navigate to https://github.com
 1. Login if needed
@@ -102,7 +102,7 @@ Add/remove a **label**
 **Assign/unassign** a user
 ```yaml
 !issue assign <id> @<user> 
-# Ex: !issue assign 3 @Pugabyte
+# Ex: !issue assign 3 @Griffin
 # Note: Make sure you @mention the user.
 ```
 
@@ -112,5 +112,5 @@ Add/remove a **label**
 !issue search <query>
 # Ex: !issue search koda
 # Ex: !issue search is:closed wiki
-# Ex: !issue search assignee:Pugabyte
+# Ex: !issue search assignee:GriffinCodes
 ```
