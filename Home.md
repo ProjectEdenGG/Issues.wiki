@@ -11,11 +11,11 @@ We are using GitHub as a replacement to Wunderlist to track tasks/projects and b
 ### Title
 This is a short (almost always less than 50 characters) description of the content of the "issue" (remember, an issue is not necessarily a problem- it's whatever we make it). You should be able to identify in a general sense what the issue is about by the title.
 ##### Good titles
-- Bane trade sign unresponsive
-- Can't use bane trade sign
+- Enchantment shop entries unresponsive
+- Can't use enchantment shop entries
 ##### Bad titles
 - Shops broken
-- RIP Trade sign
+- RIP Shops
 - Fix the thing
 
 ### Body 
